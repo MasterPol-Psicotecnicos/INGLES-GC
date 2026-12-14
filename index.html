@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Presentaciones de clase · Inglés Guardia Civil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#0f5c3e;--gd:#0a3f2b;--or:#f28c28;--mint:#7fd1a8;--yel:#ffd166;--bg:light-dark(#fff8ef,#0a1f16);--ink:light-dark(#10231a,#eef6f1);--mut:light-dark(#55665d,#a9c2b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Lato,sans-serif;line-height:1.02;margin:0}
+.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.b3d{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border:0;border-radius:16px;font:900 16px Lato,sans-serif;text-decoration:none;color:#fff;background:var(--or);box-shadow:0 6px 0 #b5600f;transition:transform .1s,box-shadow .1s,filter .15s;white-space:nowrap}
+.b3d:hover{filter:brightness(1.06)}.b3d:active{transform:translateY(5px);box-shadow:0 1px 0 #b5600f}
+.b3d.ok{background:#2fae74;box-shadow:0 6px 0 #1b7a4e}.b3d[aria-busy=true]{opacity:.75;cursor:progress}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--g);color:#fff;position:relative;overflow:hidden;border-radius:0 0 44px 44px}
+.blob{position:absolute;border-radius:50%;pointer-events:none}
+.b1{width:340px;height:340px;background:#14714c;right:-90px;top:-110px}
+.b2{width:150px;height:150px;background:var(--or);left:44%;bottom:-70px}
+.b3{width:26px;height:26px;background:var(--yel);left:7%;bottom:60px;animation:fl 5s ease-in-out infinite}
+.b4{width:16px;height:16px;background:var(--mint);right:46%;top:120px;animation:fl 4s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:22px}
+.top img{height:42px;width:auto;display:block}
+.flag{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:14px;background:#fff;color:var(--g);padding:7px 14px;border-radius:30px;box-shadow:0 4px 0 rgba(0,0,0,.2);transform:rotate(2deg)}
+.hg{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;padding:44px 0 74px}
+.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:900;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--g);background:var(--yel);padding:0 .18em;border-radius:.22em;display:inline-block;transform:rotate(-2deg)}
+.hero p{font-size:19px;color:#d6ece0;max-width:28em;margin:20px 0 28px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stats span{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);border-radius:16px;padding:8px 16px;font-weight:700;color:#d6ece0}
+.stats b{font:900 24px Outfit,sans-serif;color:#fff;margin-right:6px}
+.deck{position:relative;aspect-ratio:5/4;max-width:560px;justify-self:center;width:100%}
+.deck img{position:absolute;width:74%;border-radius:16px;border:5px solid #fff;box-shadow:0 22px 40px -14px rgba(0,0,0,.5);transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.deck img:nth-child(1){left:0;top:4%;transform:rotate(-10deg)}
+.deck img:nth-child(2){left:13%;top:20%;transform:rotate(3deg)}
+.deck img:nth-child(3){right:0;top:40%;transform:rotate(-4deg)}
+.deck:hover img:nth-child(1){transform:rotate(-16deg) translate(-16px,-10px)}
+.deck:hover img:nth-child(3){transform:rotate(2deg) translate(14px,10px)}
+.stick{position:absolute;z-index:3;font:900 15px Outfit,sans-serif;padding:10px 16px;border-radius:40px;box-shadow:0 5px 0 rgba(0,0,0,.22)}
+.s1{background:var(--or);color:#fff;right:2%;top:2%;transform:rotate(8deg)}
+.s2{background:var(--mint);color:var(--gd);left:-2%;bottom:6%;transform:rotate(-7deg)}
+@media(max-width:860px){.hg{grid-template-columns:1fr;padding:28px 0 60px}.deck{max-width:460px}.b2{left:auto;right:-50px}}
+</style>
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <div class="wrap">
+    <div class="top"><img src="logo.svg" alt="MasterPol · Formación y oposiciones"><span class="flag"><svg width="24" height="15" viewBox="0 0 60 36" aria-hidden="true"><clipPath id="c"><rect width="60" height="36" rx="4"/></clipPath><g clip-path="url(#c)"><rect width="60" height="36" fill="#012169"/><path d="M0 0l60 36M60 0L0 36" stroke="#fff" stroke-width="7"/><path d="M0 0l60 36M60 0L0 36" stroke="#C8102E" stroke-width="3"/><path d="M30 0v36M0 18h60" stroke="#fff" stroke-width="11"/><path d="M30 0v36M0 18h60" stroke="#C8102E" stroke-width="6"/></g></svg>Inglés · Guardia Civil</span></div>
+    <div class="hg">
+      <div>
+        <h1>Tus clases de inglés, <em>para llevar</em></h1>
+        <p>Descarga las presentaciones de cada sesión y repasa la gramática, el vocabulario y las trampas del examen donde quieras.</p>
+        <span id="allBtn"></span>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div class="deck" aria-hidden="true">
+        <img src="img/s01-01.jpg" alt=""><img src="img/s06-01.jpg" alt=""><img src="img/s11-01.jpg" alt="">
+        <span class="stick s1">¡Nueva sesión!</span><span class="stick s2">PowerPoint ✓</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<style>
+.list{padding:56px 0 70px}
+.lh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 20px;margin-bottom:26px}
+.lh h2{font-size:clamp(32px,4.4vw,46px);font-weight:900;letter-spacing:-.02em}
+.lh p{margin:0;color:var(--mut);font-weight:700}
+.note{display:none;margin:0 0 20px;padding:14px 18px;border-radius:16px;background:var(--yel);color:#3a2a00;font-weight:700}.note.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.card{--c:var(--g);--t:#fff;--s:#d6ece0;position:relative;display:flex;flex-direction:column;gap:12px;background:var(--c);color:var(--t);border-radius:28px;padding:18px 18px 22px;overflow:hidden;transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card.c1{--c:var(--or);--s:#fff1e0}
+.card.c2{--c:var(--mint);--t:#0a3f2b;--s:#1b5a40}
+.card.c3{--c:var(--yel);--t:#3d2a00;--s:#6b4c00}
+.big{position:absolute;right:-6px;top:-24px;font:900 150px/1 Outfit,sans-serif;color:transparent;-webkit-text-stroke:3px var(--t);opacity:.18;pointer-events:none}
+.cov{position:relative;display:block;padding:0;border:0;background:none;border-radius:16px;cursor:zoom-in}
+.cov .eye{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .2s}
+.cov .eye span{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--g);font:900 15px Lato,sans-serif;padding:10px 16px;border-radius:30px;box-shadow:0 5px 0 rgba(0,0,0,.25)}
+.cov:hover .eye,.cov:focus-visible .eye{opacity:1}
+.acts{display:flex;gap:10px}.acts .b3d{flex:1;padding:0 14px}
+.card .b3d.w{background:transparent;color:var(--t);box-shadow:inset 0 0 0 3px var(--t)}.card .b3d.w:active{transform:translateY(2px)}
+.card img{position:relative;display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:4px solid rgba(255,255,255,.85);transform:rotate(-2deg);transition:transform .25s;box-shadow:0 14px 24px -14px rgba(0,0,0,.5)}
+.card:nth-child(even) img{transform:rotate(2deg)}
+.card:hover img{transform:rotate(0) scale(1.03)}
+@media(hover:none){.cov .eye{opacity:1;place-items:end;padding:10px}}
+.lbl{font:900 15px Outfit,sans-serif;color:var(--s);margin-top:6px}
+.card h3{font-size:22px;font-weight:800;line-height:1.15}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:700;padding:4px 10px;border-radius:20px;background:rgba(255,255,255,.18);color:var(--t)}
+.c2 .chips span,.c3 .chips span{background:rgba(255,255,255,.5)}
+.meta{color:var(--s);font-size:14px;font-weight:700;margin-top:auto}
+.card .b3d{background:#fff;color:var(--g);box-shadow:0 6px 0 rgba(0,0,0,.22)}
+.card .b3d:active{box-shadow:0 1px 0 rgba(0,0,0,.22)}
+.card.c0 .b3d{color:var(--g)}.card.c1 .b3d{color:#b5600f}
+.card .b3d.w,.card.c0 .b3d.w,.card.c1 .b3d.w{color:var(--t)}
+.card .b3d.ok{background:#2fae74;color:#fff}
+footer{background:var(--g);color:#d6ece0;font-size:14px;padding:24px 0;border-radius:44px 44px 0 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+footer img{height:30px;display:block}
+</style>
+<main class="list wrap">
+  <div class="lh"><h2>Elige tu sesión</h2><p>Míralas aquí mismo o descárgalas en .pptx</p></div>
+  <p class="note" id="note" role="status"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<style>
+.vw{position:fixed;inset:0;z-index:50;background:#08170f;color:#fff;display:flex;flex-direction:column}
+.vw[hidden]{display:none}
+.vtop{display:flex;align-items:center;gap:12px;padding:12px max(16px,3vw)}
+.vtop b{font:800 18px Outfit,sans-serif;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vtop .cnt{font-weight:900;color:#ffd166;white-space:nowrap}
+.vtop .b3d{min-height:44px;padding:0 16px;font-size:14px}
+.vx{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px}
+.vx:hover{background:rgba(255,255,255,.2)}
+.vtrack{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.vtrack::-webkit-scrollbar{display:none}
+.vs{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:6px max(16px,6vw) 10px;min-height:0}
+.vs img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;border-radius:10px;box-shadow:0 20px 50px -20px rgba(0,0,0,.8);background:#fff;aspect-ratio:16/9}
+.vnav{position:absolute;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;border:0;background:#fff;color:#0f5c3e;font:900 30px/1 Outfit,sans-serif;box-shadow:0 5px 0 rgba(0,0,0,.35)}
+.vnav.p{left:max(8px,1.5vw)}.vnav.n{right:max(8px,1.5vw)}
+.vnav:disabled{opacity:.25;cursor:default}
+.vhint{display:none;text-align:center;color:#a9c2b5;font-size:14px;padding:0 16px 14px}
+@media(orientation:portrait) and (max-width:700px){.vhint{display:block}}
+.vbar{height:6px;background:rgba(255,255,255,.12)}.vbar i{display:block;height:100%;background:#f28c28;transition:width .25s}
+@media(max-width:700px){.vnav{display:none}.vtop .b3d .bl{display:none}.vs{padding:6px 8px}}
+</style>
+<div class="vw" id="vw" role="dialog" aria-modal="true" aria-labelledby="vt" hidden>
+  <div class="vtop"><b id="vt"></b><span class="cnt" id="vc"></span><span id="vdl"></span><button class="vx" id="vx" aria-label="Cerrar visor">✕</button></div>
+  <div class="vtrack" id="vtrack" tabindex="0" aria-label="Diapositivas, desliza o usa las flechas"></div>
+  <button class="vnav p" id="vp" aria-label="Diapositiva anterior">‹</button><button class="vnav n" id="vn" aria-label="Diapositiva siguiente">›</button>
+  <p class="vhint">Desliza para pasar · gira el móvil para verlas más grandes</p>
+  <div class="vbar"><i id="vbar"></i></div>
+</div>
+<footer><div class="wrap"><img src="logo.svg" alt="MasterPol"><span>Material de uso exclusivo para el alumnado de MasterPol · Elche</span></div></footer>
+
+<script>
+{
+  const MODE = 'link';
+  const S = [[1,"Pronombres, to be, have got, plurales y artículos",30,1.5],[2,"Presente simple, frecuencia, preguntas y preposiciones de tiempo",27,1.4],[3,"Presente continuo, demostrativos y preposiciones de lugar",27,1.4],[4,"Contables e incontables, cuantificadores y there is / there are",24,1.3],[5,"Pasado simple, adjetivos, comparativos y conectores básicos",27,1.5],[6,"Present perfect, also / too y viajes",51,1.9],[7,"Pasado continuo, conectores de tiempo y accidentes",50,1.9],[8,"Repaso de tiempos, el futuro y falsos amigos",53,2.1],[9,"Condicionales, conectores de contraste y el tiempo",40,1.6],[10,"Modales, adverbios y el mundo del trabajo",46,0.2],[11,"May, might, used to, question tags y salud",42,1.6]];
+  const ZIP = 'Presentaciones_Ingles_Guardia_Civil_S01-S11.zip';
+  const pad = (n) => String(n).padStart(2, '0');
+  const file = (n) => `Sesion_${pad(n)}_Ingles_Guardia_Civil.pptx`;
+  const mb = (x) => String(x).replace('.', ',') + ' MB';
+  const topics = (t) => t.split(/, | y (?=[^y]*$)/).map((x) => x.trim()).filter(Boolean);
+  const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+  const ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>';
+  const EYE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+  const btn = (f, label) => MODE === 'link'
+    ? `<a class="b3d" href="files/${f}" download>${ICON}<span class="bl">${label}</span></a>`
+    : `<button class="b3d" data-f="${f}">${ICON}<span class="bl">${label}</span></button>`;
+  document.getElementById('allBtn').innerHTML = btn(ZIP, 'Descargar todas · .zip 16,3 MB');
+  document.getElementById('stats').innerHTML = `<span><b>${S.length}</b>sesiones</span><span><b>${S.reduce((a, x) => a + x[2], 0)}</b>diapositivas</span>`;
+  document.getElementById('grid').innerHTML = S.slice().reverse().map(([n, t, d, s], i) => `<article class="card c${i % 4}"><span class="big" aria-hidden="true">${n}</span><button class="cov" data-v="${n}" aria-label="Ver las diapositivas de la sesión ${n}"><img src="img/s${pad(n)}-01.jpg" alt="" loading="lazy"><span class="eye"><span>${EYE}Ver diapositivas</span></span></button><span class="lbl">Sesión ${n}${i === 0 ? ' · la más reciente' : ''}</span><h3>${cap(topics(t).slice(0, 2).join(' y '))}</h3><div class="chips">${topics(t).slice(2).map((x) => `<span>+ ${cap(x)}</span>`).join('')}</div><span class="meta">${d} diapositivas · ${mb(s)}</span><div class="acts"><button class="b3d w" data-v="${n}">${EYE}Ver</button>${btn(file(n), 'Descargar')}</div></article>`).join('');
+
+  const vw = document.getElementById('vw'), tr = document.getElementById('vtrack'), vc = document.getElementById('vc'), vbar = document.getElementById('vbar'), vp = document.getElementById('vp'), vn = document.getElementById('vn');
+  let cur = null, last = null;
+  const idx = () => Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth));
+  const upd = () => { if (!cur) return; const i = idx(); vc.textContent = `${i + 1} / ${cur[2]}`; vbar.style.width = ((i + 1) / cur[2]) * 100 + '%'; vp.disabled = i === 0; vn.disabled = i >= cur[2] - 1; };
+  const go = (d) => { const i = Math.min(cur[2] - 1, Math.max(0, idx() + d)); tr.scrollTo({ left: i * tr.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  const openV = (n, from) => {
+    cur = S.find((x) => x[0] === n); last = from;
+    document.getElementById('vt').textContent = `Sesión ${n} · ${cur[1]}`;
+    document.getElementById('vdl').innerHTML = btn(file(n), 'Descargar');
+    tr.innerHTML = Array.from({ length: cur[2] }, (_, k) => `<div class="vs"><img src="sl/${pad(n)}-${pad(k + 1)}.jpg" alt="Diapositiva ${k + 1} de ${cur[2]}" ${k < 2 ? '' : 'loading="lazy"'} width="1280" height="720"></div>`).join('');
+    vw.hidden = false; document.body.style.overflow = 'hidden'; tr.scrollLeft = 0; upd(); tr.focus();
+  };
+  const closeV = () => { vw.hidden = true; document.body.style.overflow = ''; tr.innerHTML = ''; cur = null; if (last) last.focus(); };
+  tr.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+  window.addEventListener('resize', () => { if (cur) upd(); });
+  vp.addEventListener('click', () => go(-1)); vn.addEventListener('click', () => go(1));
+  document.getElementById('vx').addEventListener('click', closeV);
+  document.addEventListener('keydown', (e) => { if (!cur) return; if (e.key === 'Escape') closeV(); else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+  document.addEventListener('click', (e) => { const v = e.target.closest('[data-v]'); if (v) openV(+v.dataset.v, v); });
+
+  if (MODE !== 'link') {
+    const note = document.getElementById('note');
+    const say = (t) => { note.textContent = t; note.classList.toggle('on', !!t); if (t) note.scrollIntoView({ block: 'nearest' }); };
+    const dlP = (window.claude && window.claude.use) ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+    document.addEventListener('click', async (e) => {
+      const b = e.target.closest('[data-f]'); if (!b || b.getAttribute('aria-busy') === 'true') return;
+      const f = b.dataset.f, lab = b.querySelector('.bl'), old = lab.textContent;
+      say(''); b.setAttribute('aria-busy', 'true'); lab.textContent = 'Preparando…';
+      try {
+        const dl = await dlP;
+        if (!dl) { say('Las descargas solo funcionan al abrir esta página desde claude.ai con la sesión iniciada.'); return; }
+        const r = await fetch(URL_[f]); if (!r.ok) throw { code: 'fetch' };
+        await dl.save({ filename: f, data: await r.blob() });
+        b.classList.add('ok'); lab.textContent = '¡Descargado!'; setTimeout(() => { lab.textContent = old; b.classList.remove('ok'); }, 4000); return;
+      } catch (err) {
+        const c = err && err.code;
+        if (c === 'declined') say('');
+        else if (c === 'rate_limited') say('Ya hay una descarga esperando confirmación. Acéptala o cancélala y vuelve a probar.');
+        else if (c === 'host_unavailable') say('Esta app no permite guardar archivos. Abre la página en un navegador o en el ordenador.');
+        else if (c === 'fetch') say('No se ha podido cargar el archivo. Prueba otra vez en unos segundos.');
+        else say('No se ha podido descargar el archivo en esta vista. Ábrela desde claude.ai en el navegador.');
+      } finally { b.removeAttribute('aria-busy'); if (lab.textContent === 'Preparando…') lab.textContent = old; }
+    });
+  }
+}
+</script>
+</body>
+</html>
