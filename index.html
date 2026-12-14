@@ -41,17 +41,24 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset
 .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .stats span{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);border-radius:16px;padding:8px 16px;font-weight:700;color:#d6ece0}
 .stats b{font:900 24px Outfit,sans-serif;color:#fff;margin-right:6px}
-.deck{position:relative;aspect-ratio:5/4;max-width:560px;justify-self:center;width:100%}
-.deck img{position:absolute;width:74%;border-radius:16px;border:5px solid #fff;box-shadow:0 22px 40px -14px rgba(0,0,0,.5);transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
-.deck img:nth-child(1){left:0;top:4%;transform:rotate(-10deg)}
-.deck img:nth-child(2){left:13%;top:20%;transform:rotate(3deg)}
-.deck img:nth-child(3){right:0;top:40%;transform:rotate(-4deg)}
-.deck:hover img:nth-child(1){transform:rotate(-16deg) translate(-16px,-10px)}
-.deck:hover img:nth-child(3){transform:rotate(2deg) translate(14px,10px)}
-.stick{position:absolute;z-index:3;font:900 15px Outfit,sans-serif;padding:10px 16px;border-radius:40px;box-shadow:0 5px 0 rgba(0,0,0,.22)}
-.s1{background:var(--or);color:#fff;right:2%;top:2%;transform:rotate(8deg)}
-.s2{background:var(--mint);color:var(--gd);left:-2%;bottom:6%;transform:rotate(-7deg)}
-@media(max-width:860px){.hg{grid-template-columns:1fr;padding:28px 0 60px}.deck{max-width:460px}.b2{left:auto;right:-50px}}
+@media(max-width:860px){.hg{grid-template-columns:1fr;padding:28px 0 60px}</style>
+<style>
+.top{padding-top:16px}
+.top img{height:38px}
+.hg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px;padding:20px 0 34px}
+.hero{border-radius:0 0 32px 32px}
+.hero h1{font-size:clamp(30px,4vw,46px)}
+.hero p{font-size:17px;margin:6px 0 0;max-width:none}
+.hg>div:first-child{flex:1 1 380px}
+.hact{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+main.list{padding:40px 0 70px}
+.hact .stats{margin-top:0}
+.hact .stats span{padding:6px 14px}
+.b1{width:240px;height:240px;top:-120px;right:-70px}
+.b2{width:90px;height:90px;left:auto;right:30%;bottom:-55px}
+.b3{bottom:18px;left:2%}
+.b4{top:60px;right:36%}
+@media(max-width:860px){.hg{padding:16px 0 28px}.b3,.b4{display:none}main.list{padding-inline:16px}}
 </style>
 <header class="hero">
   <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
@@ -60,7 +67,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset
     <div class="hg">
       <div>
         <h1>Tus clases de inglés</h1>
-        <p>Puedes descargar/ver las presentaciones de cada sesión y repasar</p>
+        <p>Puedes ver o descargar las presentaciones de cada sesión para repasar.</p>
+      </div>
+      <div class="hact">
         <span id="allBtn"></span>
         <div class="stats" id="stats"></div>
       </div>
